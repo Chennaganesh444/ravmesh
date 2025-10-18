@@ -177,8 +177,8 @@ const ProductPage3 = () => {
               <h1 className="font-bold text-xl  text-[#0F3661] mb-4">
                 About Us
               </h1>
-              Petrotech Engineers is a trusted name in innovative and reliable
-              engineering solutions. Our team of experts works closely with
+              Petrotech Engineers is a trusted name in innovative and reliable hghg
+              engineering solutions. Our team of experts works closely with hhg
               clients to provide customized solutions while maintaining the
               highest safety and quality standards. With a strong commitment to
               excellence industry.
